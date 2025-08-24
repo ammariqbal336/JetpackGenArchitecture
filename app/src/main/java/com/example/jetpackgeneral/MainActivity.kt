@@ -7,8 +7,6 @@ import androidx.activity.enableEdgeToEdge
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.tooling.preview.Preview
 import com.example.jetpackgeneral.presentation.dashboard.DashboardScreen
-import com.example.jetpackgeneral.presentation.sidebar_navigation.SideBarWithNavigation
-import com.example.jetpackgeneral.ui.theme.JetpackGeneralTheme
 import dagger.hilt.android.AndroidEntryPoint
 
 @AndroidEntryPoint

@@ -24,14 +24,11 @@ import androidx.compose.ui.Alignment
 
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
-import androidx.navigation.compose.NavHost
-import androidx.navigation.compose.composable
 import androidx.navigation.compose.currentBackStackEntryAsState
 import androidx.navigation.compose.rememberNavController
-import com.example.jetpackgeneral.presentation.bottom_navigation.BottomNavItem
-import com.example.jetpackgeneral.presentation.nav_host.NavHostComponent
-import com.example.jetpackgeneral.presentation.sidebar_navigation.DrawerItem
-import com.example.jetpackgeneral.presentation.user.UserScreen
+import com.example.jetpackgeneral.presentation.dashboard.bottom_navigation.BottomNavItem
+import com.example.jetpackgeneral.presentation.dashboard.nav_host.NavHostComponent
+import com.example.jetpackgeneral.presentation.dashboard.sidebar_navigation.DrawerItem
 import kotlinx.coroutines.launch
 
 @OptIn(ExperimentalMaterial3Api::class)

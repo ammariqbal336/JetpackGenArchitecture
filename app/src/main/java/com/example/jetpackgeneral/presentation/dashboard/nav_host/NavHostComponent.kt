@@ -1,12 +1,11 @@
-package com.example.jetpackgeneral.presentation.nav_host
+package com.example.jetpackgeneral.presentation.dashboard.nav_host
 
-import androidx.compose.foundation.layout.padding
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.navigation.NavHostController
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
-import com.example.jetpackgeneral.presentation.bottom_navigation.BottomNavItem
+import com.example.jetpackgeneral.presentation.dashboard.bottom_navigation.BottomNavItem
 import com.example.jetpackgeneral.presentation.dashboard.DefaultScreen
 import com.example.jetpackgeneral.presentation.user.UserScreen
 

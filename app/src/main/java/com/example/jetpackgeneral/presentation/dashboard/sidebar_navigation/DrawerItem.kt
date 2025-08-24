@@ -1,11 +1,11 @@
-package com.example.jetpackgeneral.presentation.sidebar_navigation
+package com.example.jetpackgeneral.presentation.dashboard.sidebar_navigation
 
 import androidx.compose.material3.DrawerState
 import androidx.compose.material3.NavigationDrawerItem
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.navigation.NavHostController
-import com.example.jetpackgeneral.presentation.bottom_navigation.BottomNavItem
+import com.example.jetpackgeneral.presentation.dashboard.bottom_navigation.BottomNavItem
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.launch
 

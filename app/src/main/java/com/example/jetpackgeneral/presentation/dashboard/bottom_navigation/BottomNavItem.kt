@@ -1,4 +1,4 @@
-package com.example.jetpackgeneral.presentation.bottom_navigation
+package com.example.jetpackgeneral.presentation.dashboard.bottom_navigation
 
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Home
