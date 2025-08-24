@@ -83,4 +83,7 @@ dependencies {
 
     //Navigation Compose
     implementation(libs.androidx.navigation.compose)
+
+    //text to image
+    implementation("com.google.android.gms:play-services-mlkit-text-recognition:19.0.1")
 }
